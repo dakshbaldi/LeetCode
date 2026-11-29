@@ -8,7 +8,6 @@ public:
         int k = 0;
         for(int i = 0 ; i < n ; i++) if(nums[i] < pivot) ans[k++] = nums[i];
         k += ct;
-
         for(int i = 0 ; i < n ; i++) if(nums[i] > pivot) ans[k++] = nums[i];
 
         return ans;

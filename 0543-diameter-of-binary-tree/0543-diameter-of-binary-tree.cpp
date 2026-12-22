@@ -12,22 +12,17 @@
 class Solution {
 public:
 
-int height(TreeNode* node) {
+int height(TreeNode* node , int& ans) {
     if(node == NULL) return 0;
-    int lh = height(node->left);
-    int rh = height(node->right);
+    int lh = height(node->left , ans);
+    int rh = height(node->right , ans);
+    ans = max(ans , lh+rh);
 
     return 1+max(lh , rh);
 }
     int diameterOfBinaryTree(TreeNode* root) {
-        if(root == NULL) return 0;
-        int ans = INT_MIN;
-        int lh = height(root->left);
-        int rh = height(root->right);
-
-        ans = max(ans , lh+rh);
-        ans = max(ans , diameterOfBinaryTree(root->left));
-        ans = max(ans , diameterOfBinaryTree(root->right));
+        int ans = 0;
+        height(root , ans);
         return ans;
     }
 };

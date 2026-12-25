@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/dakshbaldi/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/dakshbaldi/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/dakshbaldi/LeetCode/tree/master/0509-fibonacci-number) |
+| [0542-01-matrix](https://github.com/dakshbaldi/LeetCode/tree/master/0542-01-matrix) |
 ## Recursion
 |  |
 | ------- |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/dakshbaldi/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [0525-contiguous-array](https://github.com/dakshbaldi/LeetCode/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/dakshbaldi/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/dakshbaldi/LeetCode/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/dakshbaldi/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0561-array-partition](https://github.com/dakshbaldi/LeetCode/tree/master/0561-array-partition) |
 | [0697-degree-of-an-array](https://github.com/dakshbaldi/LeetCode/tree/master/0697-degree-of-an-array) |
@@ -411,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/dakshbaldi/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/dakshbaldi/LeetCode/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/dakshbaldi/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0542-01-matrix](https://github.com/dakshbaldi/LeetCode/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/dakshbaldi/LeetCode/tree/master/0733-flood-fill) |
 | [0867-transpose-matrix](https://github.com/dakshbaldi/LeetCode/tree/master/0867-transpose-matrix) |
 | [0994-rotting-oranges](https://github.com/dakshbaldi/LeetCode/tree/master/0994-rotting-oranges) |
@@ -522,6 +525,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/dakshbaldi/LeetCode/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/dakshbaldi/LeetCode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/dakshbaldi/LeetCode/tree/master/0207-course-schedule) |
+| [0542-01-matrix](https://github.com/dakshbaldi/LeetCode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/dakshbaldi/LeetCode/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/dakshbaldi/LeetCode/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/dakshbaldi/LeetCode/tree/master/0733-flood-fill) |

@@ -244,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/dakshbaldi/LeetCode/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0049-group-anagrams](https://github.com/dakshbaldi/LeetCode/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/dakshbaldi/LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [0126-word-ladder-ii](https://github.com/dakshbaldi/LeetCode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/dakshbaldi/LeetCode/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/dakshbaldi/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/dakshbaldi/LeetCode/tree/master/0169-majority-element) |
@@ -288,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/dakshbaldi/LeetCode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/dakshbaldi/LeetCode/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/dakshbaldi/LeetCode/tree/master/0125-valid-palindrome) |
+| [0126-word-ladder-ii](https://github.com/dakshbaldi/LeetCode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/dakshbaldi/LeetCode/tree/master/0127-word-ladder) |
 | [0242-valid-anagram](https://github.com/dakshbaldi/LeetCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/dakshbaldi/LeetCode/tree/master/0344-reverse-string) |
@@ -476,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/dakshbaldi/LeetCode/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/dakshbaldi/LeetCode/tree/master/0077-combinations) |
 | [0090-subsets-ii](https://github.com/dakshbaldi/LeetCode/tree/master/0090-subsets-ii) |
+| [0126-word-ladder-ii](https://github.com/dakshbaldi/LeetCode/tree/master/0126-word-ladder-ii) |
 | [0216-combination-sum-iii](https://github.com/dakshbaldi/LeetCode/tree/master/0216-combination-sum-iii) |
 ## Enumeration
 |  |
@@ -544,6 +547,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/dakshbaldi/LeetCode/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/dakshbaldi/LeetCode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/dakshbaldi/LeetCode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0126-word-ladder-ii](https://github.com/dakshbaldi/LeetCode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/dakshbaldi/LeetCode/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/dakshbaldi/LeetCode/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/dakshbaldi/LeetCode/tree/master/0199-binary-tree-right-side-view) |
@@ -614,5 +618,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bidirectional Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/dakshbaldi/LeetCode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/dakshbaldi/LeetCode/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
